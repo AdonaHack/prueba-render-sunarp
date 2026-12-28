@@ -1,0 +1,1097 @@
+{
+  "JMR PROYECTOS": {
+    "consultadoEl": "2026-12-28T04:07:02.304Z",
+    "resultados": [
+      {
+        "razon_social": "JMR PROYECTOS S.A.C.",
+        "razonSocial": "JMR PROYECTOS S.A.C.",
+        "nombre": "JMR PROYECTOS S.A.C.",
+        "siglas": "",
+        "partida": "12466100",
+        "oficina": "LIMA",
+        "raw": [
+          "1",
+          "12466100",
+          "JMR PROYECTOS S.A.C.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "JMR PROYECTOS Y CONSTRUCCION SOCIEDAD ANONIMA CERRADA",
+        "razonSocial": "JMR PROYECTOS Y CONSTRUCCION SOCIEDAD ANONIMA CERRADA",
+        "nombre": "JMR PROYECTOS Y CONSTRUCCION SOCIEDAD ANONIMA CERRADA",
+        "siglas": "JMR P Y C S.A.C",
+        "partida": "11190859",
+        "oficina": "CUSCO",
+        "raw": [
+          "2",
+          "11190859",
+          "JMR PROYECTOS Y CONSTRUCCION SOCIEDAD ANONIMA CERRADA",
+          "JMR P Y C S.A.C",
+          "CUSCO"
+        ]
+      }
+    ]
+  },
+  "BOTICA SMARTMEDIC": {
+    "consultadoEl": "2026-12-28T04:08:52.625Z",
+    "resultados": [
+      {
+        "razon_social": "BOTICA SMARTMEDIC S.A.C.",
+        "razonSocial": "BOTICA SMARTMEDIC S.A.C.",
+        "nombre": "BOTICA SMARTMEDIC S.A.C.",
+        "siglas": "",
+        "partida": "16226746",
+        "oficina": "LIMA",
+        "raw": [
+          "1",
+          "16226746",
+          "BOTICA SMARTMEDIC S.A.C.",
+          "",
+          "LIMA"
+        ]
+      }
+    ]
+  },
+  "FARMACIA": {
+    "consultadoEl": "2026-12-28T05:08:41.261Z",
+    "resultados": [
+      {
+        "razon_social": "FARMACIA INTERNACIONAL S.C.R.LTDA.",
+        "razonSocial": "FARMACIA INTERNACIONAL S.C.R.LTDA.",
+        "nombre": "FARMACIA INTERNACIONAL S.C.R.LTDA.",
+        "siglas": "",
+        "partida": "02077608",
+        "oficina": "CUSCO",
+        "raw": [
+          "1",
+          "02077608",
+          "FARMACIA INTERNACIONAL S.C.R.LTDA.",
+          "",
+          "CUSCO"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA - AUDIO PUBLICITARIO EIRL",
+        "razonSocial": "FARMACIA - AUDIO PUBLICITARIO EIRL",
+        "nombre": "FARMACIA - AUDIO PUBLICITARIO EIRL",
+        "siglas": "",
+        "partida": "13712976",
+        "oficina": "LIMA",
+        "raw": [
+          "2",
+          "13712976",
+          "FARMACIA - AUDIO PUBLICITARIO EIRL",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA 1A SOCIEDAD ANONIMA CERRADA",
+        "razonSocial": "FARMACIA 1A SOCIEDAD ANONIMA CERRADA",
+        "nombre": "FARMACIA 1A SOCIEDAD ANONIMA CERRADA",
+        "siglas": "FARMACIA 1A S.A.C.",
+        "partida": "11301768",
+        "oficina": "HUANCAYO",
+        "raw": [
+          "3",
+          "11301768",
+          "FARMACIA 1A SOCIEDAD ANONIMA CERRADA",
+          "FARMACIA 1A S.A.C.",
+          "HUANCAYO"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA 2000 E.I.R.L.",
+        "razonSocial": "FARMACIA 2000 E.I.R.L.",
+        "nombre": "FARMACIA 2000 E.I.R.L.",
+        "siglas": "",
+        "partida": "02000861",
+        "oficina": "CASMA",
+        "raw": [
+          "4",
+          "02000861",
+          "FARMACIA 2000 E.I.R.L.",
+          "",
+          "CASMA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA 365 DAYS E.I.R.L.",
+        "razonSocial": "FARMACIA 365 DAYS E.I.R.L.",
+        "nombre": "FARMACIA 365 DAYS E.I.R.L.",
+        "siglas": "",
+        "partida": "11160970",
+        "oficina": "MAYNAS",
+        "raw": [
+          "5",
+          "11160970",
+          "FARMACIA 365 DAYS E.I.R.L.",
+          "",
+          "MAYNAS"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA ACUARIO'S E.I.R.L.",
+        "razonSocial": "FARMACIA ACUARIO'S E.I.R.L.",
+        "nombre": "FARMACIA ACUARIO'S E.I.R.L.",
+        "siglas": "",
+        "partida": "11582922",
+        "oficina": "TRUJILLO",
+        "raw": [
+          "6",
+          "11582922",
+          "FARMACIA ACUARIO'S E.I.R.L.",
+          "",
+          "TRUJILLO"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AGNES S.R.LTDA",
+        "razonSocial": "FARMACIA AGNES S.R.LTDA",
+        "nombre": "FARMACIA AGNES S.R.LTDA",
+        "siglas": "",
+        "partida": "01187704",
+        "oficina": "AREQUIPA",
+        "raw": [
+          "7",
+          "01187704",
+          "FARMACIA AGNES S.R.LTDA",
+          "",
+          "AREQUIPA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AGRICOLA TIERRA SANA SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+        "razonSocial": "FARMACIA AGRICOLA TIERRA SANA SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+        "nombre": "FARMACIA AGRICOLA TIERRA SANA SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+        "siglas": "",
+        "partida": "11114776",
+        "oficina": "HUANUCO",
+        "raw": [
+          "8",
+          "11114776",
+          "FARMACIA AGRICOLA TIERRA SANA SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+          "",
+          "HUANUCO"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AGROQUIMICA DE MEXICO, S.A. DE C.V.",
+        "razonSocial": "FARMACIA AGROQUIMICA DE MEXICO, S.A. DE C.V.",
+        "nombre": "FARMACIA AGROQUIMICA DE MEXICO, S.A. DE C.V.",
+        "siglas": "",
+        "partida": "13134086",
+        "oficina": "LIMA",
+        "raw": [
+          "9",
+          "13134086",
+          "FARMACIA AGROQUIMICA DE MEXICO, S.A. DE C.V.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AKWA S.A.C.",
+        "razonSocial": "FARMACIA AKWA S.A.C.",
+        "nombre": "FARMACIA AKWA S.A.C.",
+        "siglas": "",
+        "partida": "13378504",
+        "oficina": "LIMA",
+        "raw": [
+          "10",
+          "13378504",
+          "FARMACIA AKWA S.A.C.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA ALAMEDA E.I.R.L",
+        "razonSocial": "FARMACIA ALAMEDA E.I.R.L",
+        "nombre": "FARMACIA ALAMEDA E.I.R.L",
+        "siglas": "",
+        "partida": "11162274",
+        "oficina": "MADRE DE DIOS",
+        "raw": [
+          "11",
+          "11162274",
+          "FARMACIA ALAMEDA E.I.R.L",
+          "",
+          "MADRE DE DIOS"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA ALBORADA E.I.R.L.",
+        "razonSocial": "FARMACIA ALBORADA E.I.R.L.",
+        "nombre": "FARMACIA ALBORADA E.I.R.L.",
+        "siglas": "",
+        "partida": "01359967",
+        "oficina": "LIMA",
+        "raw": [
+          "12",
+          "01359967",
+          "FARMACIA ALBORADA E.I.R.L.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA ALEJANDRA S.R.LTDA.",
+        "razonSocial": "FARMACIA ALEJANDRA S.R.LTDA.",
+        "nombre": "FARMACIA ALEJANDRA S.R.LTDA.",
+        "siglas": "",
+        "partida": "00602035",
+        "oficina": "LIMA",
+        "raw": [
+          "13",
+          "00602035",
+          "FARMACIA ALEJANDRA S.R.LTDA.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA ALFA SAC",
+        "razonSocial": "FARMACIA ALFA SAC",
+        "nombre": "FARMACIA ALFA SAC",
+        "siglas": "",
+        "partida": "11671571",
+        "oficina": "LIMA",
+        "raw": [
+          "14",
+          "11671571",
+          "FARMACIA ALFA SAC",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA ALTIPLANO S.A.C.",
+        "razonSocial": "FARMACIA ALTIPLANO S.A.C.",
+        "nombre": "FARMACIA ALTIPLANO S.A.C.",
+        "siglas": "",
+        "partida": "11303164",
+        "oficina": "JULIACA",
+        "raw": [
+          "15",
+          "11303164",
+          "FARMACIA ALTIPLANO S.A.C.",
+          "",
+          "JULIACA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AMADA S.A.C.",
+        "razonSocial": "FARMACIA AMADA S.A.C.",
+        "nombre": "FARMACIA AMADA S.A.C.",
+        "siglas": "",
+        "partida": "11495231",
+        "oficina": "CHICLAYO",
+        "raw": [
+          "16",
+          "11495231",
+          "FARMACIA AMADA S.A.C.",
+          "",
+          "CHICLAYO"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AMELOS SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+        "razonSocial": "FARMACIA AMELOS SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+        "nombre": "FARMACIA AMELOS SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+        "siglas": "FARMACIA AMELOS S.R.LTDA.",
+        "partida": "03010782",
+        "oficina": "LIMA",
+        "raw": [
+          "17",
+          "03010782",
+          "FARMACIA AMELOS SOCIEDAD DE RESPONSABILIDAD LIMITADA",
+          "FARMACIA AMELOS S.R.LTDA.",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AMERICA E.I.R.L.",
+        "razonSocial": "FARMACIA AMERICA E.I.R.L.",
+        "nombre": "FARMACIA AMERICA E.I.R.L.",
+        "siglas": "",
+        "partida": "05024331",
+        "oficina": "TACNA",
+        "raw": [
+          "18",
+          "05024331",
+          "FARMACIA AMERICA E.I.R.L.",
+          "",
+          "TACNA"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AMERICANA E.I.R.L.",
+        "razonSocial": "FARMACIA AMERICANA E.I.R.L.",
+        "nombre": "FARMACIA AMERICANA E.I.R.L.",
+        "siglas": "",
+        "partida": "70001818",
+        "oficina": "CALLAO",
+        "raw": [
+          "19",
+          "70001818",
+          "FARMACIA AMERICANA E.I.R.L.",
+          "",
+          "CALLAO"
+        ]
+      },
+      {
+        "razon_social": "FARMACIA AMERICANA S.R.L.",
+        "razonSocial": "FARMACIA AMERICANA S.R.L.",
+        "nombre": "FARMACIA AMERICANA S.R.L.",
+        "siglas": "",
+        "partida": "00081558",
+        "oficina": "LIMA",
+        "raw": [
+          "20",
+          "00081558",
+          "FARMACIA AMERICANA S.R.L.",
+          "",
+          "LIMA"
+        ]
+      }
+    ]
+  },
+  "NOTARIA": {
+    "consultadoEl": "2026-12-28T05:08:59.503Z",
+    "resultados": [
+      {
+        "razon_social": "NOTARIA ALMONACID E.I.R.L.",
+        "razonSocial": "NOTARIA ALMONACID E.I.R.L.",
+        "nombre": "NOTARIA ALMONACID E.I.R.L.",
+        "siglas": "",
+        "partida": "11095535",
+        "oficina": "AYACUCHO",
+        "raw": [
+          "1",
+          "11095535",
+          "NOTARIA ALMONACID E.I.R.L.",
+          "",
+          "AYACUCHO"
+        ]
+      },
+      {
+        "razon_social": "NOTARIA AYALA ALVARADO E.I.R.L.",
+        "razonSocial": "NOTARIA AYALA ALVARADO E.I.R.L.",
+        "nombre": "NOTARIA AYALA ALVARADO E.I.R.L.",
+        "siglas": "",
+        "partida": "13837329",
+        "oficina": "LIMA",
+        "raw": [
+          "2",
+          "13837329",
+          "NOTARIA AYALA ALVARADO E.I.R.L.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "NOTARIA DOMPER E.I.R.L.",
+        "razonSocial": "NOTARIA DOMPER E.I.R.L.",
+        "nombre": "NOTARIA DOMPER E.I.R.L.",
+        "siglas": "",
+        "partida": "11030287",
+        "oficina": "YURIMAGUAS",
+        "raw": [
+          "3",
+          "11030287",
+          "NOTARIA DOMPER E.I.R.L.",
+          "",
+          "YURIMAGUAS"
+        ]
+      },
+      {
+        "razon_social": "NOTARIA FLORENTINO QUISPE RAMOS E.I.R.L.",
+        "razonSocial": "NOTARIA FLORENTINO QUISPE RAMOS E.I.R.L.",
+        "nombre": "NOTARIA FLORENTINO QUISPE RAMOS E.I.R.L.",
+        "siglas": "",
+        "partida": "11140773",
+        "oficina": "MAYNAS",
+        "raw": [
+          "4",
+          "11140773",
+          "NOTARIA FLORENTINO QUISPE RAMOS E.I.R.L.",
+          "",
+          "MAYNAS"
+        ]
+      },
+      {
+        "razon_social": "NOTARIA ORIHUELA IBERICO EIRL",
+        "razonSocial": "NOTARIA ORIHUELA IBERICO EIRL",
+        "nombre": "NOTARIA ORIHUELA IBERICO EIRL",
+        "siglas": "",
+        "partida": "11680907",
+        "oficina": "LIMA",
+        "raw": [
+          "5",
+          "11680907",
+          "NOTARIA ORIHUELA IBERICO EIRL",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "NOTARIA PRADO CALDERON E.I.R.L.",
+        "razonSocial": "NOTARIA PRADO CALDERON E.I.R.L.",
+        "nombre": "NOTARIA PRADO CALDERON E.I.R.L.",
+        "siglas": "",
+        "partida": "11089521",
+        "oficina": "AYACUCHO",
+        "raw": [
+          "6",
+          "11089521",
+          "NOTARIA PRADO CALDERON E.I.R.L.",
+          "",
+          "AYACUCHO"
+        ]
+      },
+      {
+        "razon_social": "NOTARIA VILLAR QUEVEDO E.I.R.L.",
+        "razonSocial": "NOTARIA VILLAR QUEVEDO E.I.R.L.",
+        "nombre": "NOTARIA VILLAR QUEVEDO E.I.R.L.",
+        "siglas": "",
+        "partida": "11086789",
+        "oficina": "MAYNAS",
+        "raw": [
+          "7",
+          "11086789",
+          "NOTARIA VILLAR QUEVEDO E.I.R.L.",
+          "",
+          "MAYNAS"
+        ]
+      },
+      {
+        "razon_social": "NOTARIALE E.I.R.L.",
+        "razonSocial": "NOTARIALE E.I.R.L.",
+        "nombre": "NOTARIALE E.I.R.L.",
+        "siglas": "",
+        "partida": "15338021",
+        "oficina": "LIMA",
+        "raw": [
+          "8",
+          "15338021",
+          "NOTARIALE E.I.R.L.",
+          "",
+          "LIMA"
+        ]
+      }
+    ]
+  },
+  "CAFETERIA": {
+    "consultadoEl": "2026-12-28T05:09:11.821Z",
+    "resultados": [
+      {
+        "razon_social": "CAFETERIA & HELADERIA RIKO' S S.A.C.",
+        "razonSocial": "CAFETERIA & HELADERIA RIKO' S S.A.C.",
+        "nombre": "CAFETERIA & HELADERIA RIKO' S S.A.C.",
+        "siglas": "",
+        "partida": "11456645",
+        "oficina": "TRUJILLO",
+        "raw": [
+          "1",
+          "11456645",
+          "CAFETERIA & HELADERIA RIKO' S S.A.C.",
+          "",
+          "TRUJILLO"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA AEROPUERTO EMPRESA INDIVIDUAL DE R.LTDA.",
+        "razonSocial": "CAFETERIA AEROPUERTO EMPRESA INDIVIDUAL DE R.LTDA.",
+        "nombre": "CAFETERIA AEROPUERTO EMPRESA INDIVIDUAL DE R.LTDA.",
+        "siglas": "",
+        "partida": "02080401",
+        "oficina": "CUSCO",
+        "raw": [
+          "2",
+          "02080401",
+          "CAFETERIA AEROPUERTO EMPRESA INDIVIDUAL DE R.LTDA.",
+          "",
+          "CUSCO"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA AGUA MORENA DEL PERU - MONZON E.I.R.L.",
+        "razonSocial": "CAFETERIA AGUA MORENA DEL PERU - MONZON E.I.R.L.",
+        "nombre": "CAFETERIA AGUA MORENA DEL PERU - MONZON E.I.R.L.",
+        "siglas": "",
+        "partida": "11077170",
+        "oficina": "TINGO MARIA",
+        "raw": [
+          "3",
+          "11077170",
+          "CAFETERIA AGUA MORENA DEL PERU - MONZON E.I.R.L.",
+          "",
+          "TINGO MARIA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA AL PASA E.I.R.LTDA.",
+        "razonSocial": "CAFETERIA AL PASA E.I.R.LTDA.",
+        "nombre": "CAFETERIA AL PASA E.I.R.LTDA.",
+        "siglas": "",
+        "partida": "02079809",
+        "oficina": "CUSCO",
+        "raw": [
+          "4",
+          "02079809",
+          "CAFETERIA AL PASA E.I.R.LTDA.",
+          "",
+          "CUSCO"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA AMAZONICA S.A.C.",
+        "razonSocial": "CAFETERIA AMAZONICA S.A.C.",
+        "nombre": "CAFETERIA AMAZONICA S.A.C.",
+        "siglas": "",
+        "partida": "11240595",
+        "oficina": "PUCALLPA",
+        "raw": [
+          "5",
+          "11240595",
+          "CAFETERIA AMAZONICA S.A.C.",
+          "",
+          "PUCALLPA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA AMOR EN LLAMAS SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+        "razonSocial": "CAFETERIA AMOR EN LLAMAS SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+        "nombre": "CAFETERIA AMOR EN LLAMAS SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+        "siglas": "",
+        "partida": "11060548",
+        "oficina": "ABANCAY",
+        "raw": [
+          "6",
+          "11060548",
+          "CAFETERIA AMOR EN LLAMAS SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA",
+          "",
+          "ABANCAY"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA ARABICA GOURMET SOCIEDAD ANONIMA CERRADA",
+        "razonSocial": "CAFETERIA ARABICA GOURMET SOCIEDAD ANONIMA CERRADA",
+        "nombre": "CAFETERIA ARABICA GOURMET SOCIEDAD ANONIMA CERRADA",
+        "siglas": "CAFETERIA ARABICA GOURMET S.A.C.",
+        "partida": "11171654",
+        "oficina": "PIURA",
+        "raw": [
+          "7",
+          "11171654",
+          "CAFETERIA ARABICA GOURMET SOCIEDAD ANONIMA CERRADA",
+          "CAFETERIA ARABICA GOURMET S.A.C.",
+          "PIURA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA AROMA CAFE SAC",
+        "razonSocial": "CAFETERIA AROMA CAFE SAC",
+        "nombre": "CAFETERIA AROMA CAFE SAC",
+        "siglas": "",
+        "partida": "11053365",
+        "oficina": "JAEN",
+        "raw": [
+          "8",
+          "11053365",
+          "CAFETERIA AROMA CAFE SAC",
+          "",
+          "JAEN"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA AROMASS E.I.R.L.",
+        "razonSocial": "CAFETERIA AROMASS E.I.R.L.",
+        "nombre": "CAFETERIA AROMASS E.I.R.L.",
+        "siglas": "",
+        "partida": "11517480",
+        "oficina": "TRUJILLO",
+        "raw": [
+          "9",
+          "11517480",
+          "CAFETERIA AROMASS E.I.R.L.",
+          "",
+          "TRUJILLO"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA ASTORIA LIMA E.I.R.L.",
+        "razonSocial": "CAFETERIA ASTORIA LIMA E.I.R.L.",
+        "nombre": "CAFETERIA ASTORIA LIMA E.I.R.L.",
+        "siglas": "",
+        "partida": "11581349",
+        "oficina": "AREQUIPA",
+        "raw": [
+          "10",
+          "11581349",
+          "CAFETERIA ASTORIA LIMA E.I.R.L.",
+          "",
+          "AREQUIPA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA ATELIER EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+        "razonSocial": "CAFETERIA ATELIER EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+        "nombre": "CAFETERIA ATELIER EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+        "siglas": "CAFETERIA ATELIER E.I.R.L.",
+        "partida": "14569001",
+        "oficina": "LIMA",
+        "raw": [
+          "11",
+          "14569001",
+          "CAFETERIA ATELIER EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+          "CAFETERIA ATELIER E.I.R.L.",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA BELEN E.I.R.L.",
+        "razonSocial": "CAFETERIA BELEN E.I.R.L.",
+        "nombre": "CAFETERIA BELEN E.I.R.L.",
+        "siglas": "",
+        "partida": "11075167",
+        "oficina": "PIURA",
+        "raw": [
+          "12",
+          "11075167",
+          "CAFETERIA BELEN E.I.R.L.",
+          "",
+          "PIURA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA BOCAITOS E.I.R.L.",
+        "razonSocial": "CAFETERIA BOCAITOS E.I.R.L.",
+        "nombre": "CAFETERIA BOCAITOS E.I.R.L.",
+        "siglas": "",
+        "partida": "11297410",
+        "oficina": "PIURA",
+        "raw": [
+          "13",
+          "11297410",
+          "CAFETERIA BOCAITOS E.I.R.L.",
+          "",
+          "PIURA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA CAMPO VERDE S.A.C.",
+        "razonSocial": "CAFETERIA CAMPO VERDE S.A.C.",
+        "nombre": "CAFETERIA CAMPO VERDE S.A.C.",
+        "siglas": "",
+        "partida": "11209543",
+        "oficina": "PUCALLPA",
+        "raw": [
+          "14",
+          "11209543",
+          "CAFETERIA CAMPO VERDE S.A.C.",
+          "",
+          "PUCALLPA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA CATALINA S.A.C.",
+        "razonSocial": "CAFETERIA CATALINA S.A.C.",
+        "nombre": "CAFETERIA CATALINA S.A.C.",
+        "siglas": "",
+        "partida": "14300024",
+        "oficina": "LIMA",
+        "raw": [
+          "15",
+          "14300024",
+          "CAFETERIA CATALINA S.A.C.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA CHOTCAFE E.I.R.L.",
+        "razonSocial": "CAFETERIA CHOTCAFE E.I.R.L.",
+        "nombre": "CAFETERIA CHOTCAFE E.I.R.L.",
+        "siglas": "",
+        "partida": "11107795",
+        "oficina": "CHOTA",
+        "raw": [
+          "16",
+          "11107795",
+          "CAFETERIA CHOTCAFE E.I.R.L.",
+          "",
+          "CHOTA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA COFFEE PANDA JAEN E.I.R.L",
+        "razonSocial": "CAFETERIA COFFEE PANDA JAEN E.I.R.L",
+        "nombre": "CAFETERIA COFFEE PANDA JAEN E.I.R.L",
+        "siglas": "",
+        "partida": "11474706",
+        "oficina": "CHICLAYO",
+        "raw": [
+          "17",
+          "11474706",
+          "CAFETERIA COFFEE PANDA JAEN E.I.R.L",
+          "",
+          "CHICLAYO"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA CUBANA D´ACHE",
+        "razonSocial": "CAFETERIA CUBANA D´ACHE",
+        "nombre": "CAFETERIA CUBANA D´ACHE",
+        "siglas": "",
+        "partida": "50164040",
+        "oficina": "HUACHO",
+        "raw": [
+          "18",
+          "50164040",
+          "CAFETERIA CUBANA D´ACHE",
+          "",
+          "HUACHO"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA CUNCO PERU SOCIEDAD ANONIMA CERRADA",
+        "razonSocial": "CAFETERIA CUNCO PERU SOCIEDAD ANONIMA CERRADA",
+        "nombre": "CAFETERIA CUNCO PERU SOCIEDAD ANONIMA CERRADA",
+        "siglas": "CAFETERIA CUNCO PERU S.A.C.",
+        "partida": "11069099",
+        "oficina": "TINGO MARIA",
+        "raw": [
+          "19",
+          "11069099",
+          "CAFETERIA CUNCO PERU SOCIEDAD ANONIMA CERRADA",
+          "CAFETERIA CUNCO PERU S.A.C.",
+          "TINGO MARIA"
+        ]
+      },
+      {
+        "razon_social": "CAFETERIA D & D E.I.R.L.",
+        "razonSocial": "CAFETERIA D & D E.I.R.L.",
+        "nombre": "CAFETERIA D & D E.I.R.L.",
+        "siglas": "",
+        "partida": "14396176",
+        "oficina": "LIMA",
+        "raw": [
+          "20",
+          "14396176",
+          "CAFETERIA D & D E.I.R.L.",
+          "",
+          "LIMA"
+        ]
+      }
+    ]
+  },
+  "HELADOS": {
+    "consultadoEl": "2026-12-28T05:09:26.186Z",
+    "resultados": [
+      {
+        "razon_social": "HELADOS & CAFE MONDO GELATO E.I.R.L.",
+        "razonSocial": "HELADOS & CAFE MONDO GELATO E.I.R.L.",
+        "nombre": "HELADOS & CAFE MONDO GELATO E.I.R.L.",
+        "siglas": "",
+        "partida": "12741478",
+        "oficina": "LIMA",
+        "raw": [
+          "1",
+          "12741478",
+          "HELADOS & CAFE MONDO GELATO E.I.R.L.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS & GUSTOS RUPAY 2016 E.I.R.L.",
+        "razonSocial": "HELADOS & GUSTOS RUPAY 2016 E.I.R.L.",
+        "nombre": "HELADOS & GUSTOS RUPAY 2016 E.I.R.L.",
+        "siglas": "",
+        "partida": "13783349",
+        "oficina": "LIMA",
+        "raw": [
+          "2",
+          "13783349",
+          "HELADOS & GUSTOS RUPAY 2016 E.I.R.L.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ANGELO E.I.R.L.",
+        "razonSocial": "HELADOS ANGELO E.I.R.L.",
+        "nombre": "HELADOS ANGELO E.I.R.L.",
+        "siglas": "",
+        "partida": "16338983",
+        "oficina": "LIMA",
+        "raw": [
+          "3",
+          "16338983",
+          "HELADOS ANGELO E.I.R.L.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARGENTINOS E.I.R.L.",
+        "razonSocial": "HELADOS ARGENTINOS E.I.R.L.",
+        "nombre": "HELADOS ARGENTINOS E.I.R.L.",
+        "siglas": "",
+        "partida": "15272899",
+        "oficina": "LIMA",
+        "raw": [
+          "4",
+          "15272899",
+          "HELADOS ARGENTINOS E.I.R.L.",
+          "",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES ASAI SOCIEDAD ANONIMA CERRADA",
+        "razonSocial": "HELADOS ARTESANALES ASAI SOCIEDAD ANONIMA CERRADA",
+        "nombre": "HELADOS ARTESANALES ASAI SOCIEDAD ANONIMA CERRADA",
+        "siglas": "HELADOS ASAI S.A.C",
+        "partida": "11143591",
+        "oficina": "MADRE DE DIOS",
+        "raw": [
+          "5",
+          "11143591",
+          "HELADOS ARTESANALES ASAI SOCIEDAD ANONIMA CERRADA",
+          "HELADOS ASAI S.A.C",
+          "MADRE DE DIOS"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES BAHEKA E.I.R.L.",
+        "razonSocial": "HELADOS ARTESANALES BAHEKA E.I.R.L.",
+        "nombre": "HELADOS ARTESANALES BAHEKA E.I.R.L.",
+        "siglas": "",
+        "partida": "11137652",
+        "oficina": "AYACUCHO",
+        "raw": [
+          "6",
+          "11137652",
+          "HELADOS ARTESANALES BAHEKA E.I.R.L.",
+          "",
+          "AYACUCHO"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES CAJAMARCA E.I.R.L.",
+        "razonSocial": "HELADOS ARTESANALES CAJAMARCA E.I.R.L.",
+        "nombre": "HELADOS ARTESANALES CAJAMARCA E.I.R.L.",
+        "siglas": "",
+        "partida": "11192101",
+        "oficina": "CAJAMARCA",
+        "raw": [
+          "7",
+          "11192101",
+          "HELADOS ARTESANALES CAJAMARCA E.I.R.L.",
+          "",
+          "CAJAMARCA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES DEL NORTE EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+        "razonSocial": "HELADOS ARTESANALES DEL NORTE EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+        "nombre": "HELADOS ARTESANALES DEL NORTE EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+        "siglas": "",
+        "partida": "11290490",
+        "oficina": "PIURA",
+        "raw": [
+          "8",
+          "11290490",
+          "HELADOS ARTESANALES DEL NORTE EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA",
+          "",
+          "PIURA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES DEL SUR E.I.R.L.",
+        "razonSocial": "HELADOS ARTESANALES DEL SUR E.I.R.L.",
+        "nombre": "HELADOS ARTESANALES DEL SUR E.I.R.L.",
+        "siglas": "",
+        "partida": "11029601",
+        "oficina": "ILO",
+        "raw": [
+          "9",
+          "11029601",
+          "HELADOS ARTESANALES DEL SUR E.I.R.L.",
+          "",
+          "ILO"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES DEL SUYO S.A.C.",
+        "razonSocial": "HELADOS ARTESANALES DEL SUYO S.A.C.",
+        "nombre": "HELADOS ARTESANALES DEL SUYO S.A.C.",
+        "siglas": "",
+        "partida": "11074715",
+        "oficina": "HUAMACHUCO",
+        "raw": [
+          "10",
+          "11074715",
+          "HELADOS ARTESANALES DEL SUYO S.A.C.",
+          "",
+          "HUAMACHUCO"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES DLEITE C & C S.R.L.",
+        "razonSocial": "HELADOS ARTESANALES DLEITE C & C S.R.L.",
+        "nombre": "HELADOS ARTESANALES DLEITE C & C S.R.L.",
+        "siglas": "",
+        "partida": "11323950",
+        "oficina": "JULIACA",
+        "raw": [
+          "11",
+          "11323950",
+          "HELADOS ARTESANALES DLEITE C & C S.R.L.",
+          "",
+          "JULIACA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES D´MIKA E.I.R.L.",
+        "razonSocial": "HELADOS ARTESANALES D´MIKA E.I.R.L.",
+        "nombre": "HELADOS ARTESANALES D´MIKA E.I.R.L.",
+        "siglas": "HELADOS ARTESANALES D´MIKA",
+        "partida": "14946699",
+        "oficina": "LIMA",
+        "raw": [
+          "12",
+          "14946699",
+          "HELADOS ARTESANALES D´MIKA E.I.R.L.",
+          "HELADOS ARTESANALES D´MIKA",
+          "LIMA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES E.T. SOCIEDAD ANONIMA CERRADA",
+        "razonSocial": "HELADOS ARTESANALES E.T. SOCIEDAD ANONIMA CERRADA",
+        "nombre": "HELADOS ARTESANALES E.T. SOCIEDAD ANONIMA CERRADA",
+        "siglas": "HELADOS ARTESANALES E.T. S.A.C.",
+        "partida": "21326198",
+        "oficina": "CAÑETE",
+        "raw": [
+          "13",
+          "21326198",
+          "HELADOS ARTESANALES E.T. SOCIEDAD ANONIMA CERRADA",
+          "HELADOS ARTESANALES E.T. S.A.C.",
+          "CAÑETE"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES FRIO CAPRICHO S.A.C.S.",
+        "razonSocial": "HELADOS ARTESANALES FRIO CAPRICHO S.A.C.S.",
+        "nombre": "HELADOS ARTESANALES FRIO CAPRICHO S.A.C.S.",
+        "siglas": "HELADOS AFC S.A.C.S.",
+        "partida": "11164345",
+        "oficina": "MOYOBAMBA",
+        "raw": [
+          "14",
+          "11164345",
+          "HELADOS ARTESANALES FRIO CAPRICHO S.A.C.S.",
+          "HELADOS AFC S.A.C.S.",
+          "MOYOBAMBA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTESANALES FRIORICO'S E.I.R.L.",
+        "razonSocial": "HELADOS ARTESANALES FRIORICO'S E.I.R.L.",
+        "nombre": "HELADOS ARTESANALES FRIORICO'S E.I.R.L.",
+        "siglas": "",
+        "partida": "11060325",
+        "oficina": "TINGO MARIA",
+        "raw": [
+          "15",
+          "11060325",
+          "HELADOS ARTESANALES FRIORICO'S E.I.R.L.",
+          "",
+          "TINGO MARIA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTIKA CAJAMARCA S.R.L.",
+        "razonSocial": "HELADOS ARTIKA CAJAMARCA S.R.L.",
+        "nombre": "HELADOS ARTIKA CAJAMARCA S.R.L.",
+        "siglas": "",
+        "partida": "11228409",
+        "oficina": "CAJAMARCA",
+        "raw": [
+          "16",
+          "11228409",
+          "HELADOS ARTIKA CAJAMARCA S.R.L.",
+          "",
+          "CAJAMARCA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTIKA NORTE S.R.L.",
+        "razonSocial": "HELADOS ARTIKA NORTE S.R.L.",
+        "nombre": "HELADOS ARTIKA NORTE S.R.L.",
+        "siglas": "",
+        "partida": "02105793",
+        "oficina": "CHICLAYO",
+        "raw": [
+          "17",
+          "02105793",
+          "HELADOS ARTIKA NORTE S.R.L.",
+          "",
+          "CHICLAYO"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTIKA PIURA S.R.L.",
+        "razonSocial": "HELADOS ARTIKA PIURA S.R.L.",
+        "nombre": "HELADOS ARTIKA PIURA S.R.L.",
+        "siglas": "",
+        "partida": "11169163",
+        "oficina": "PIURA",
+        "raw": [
+          "18",
+          "11169163",
+          "HELADOS ARTIKA PIURA S.R.L.",
+          "",
+          "PIURA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTIKA S.A.C.",
+        "razonSocial": "HELADOS ARTIKA S.A.C.",
+        "nombre": "HELADOS ARTIKA S.A.C.",
+        "siglas": "",
+        "partida": "11005347",
+        "oficina": "ICA",
+        "raw": [
+          "19",
+          "11005347",
+          "HELADOS ARTIKA S.A.C.",
+          "",
+          "ICA"
+        ]
+      },
+      {
+        "razon_social": "HELADOS ARTIKA SELVA E.I.R.L.",
+        "razonSocial": "HELADOS ARTIKA SELVA E.I.R.L.",
+        "nombre": "HELADOS ARTIKA SELVA E.I.R.L.",
+        "siglas": "",
+        "partida": "11046388",
+        "oficina": "TARAPOTO",
+        "raw": [
+          "20",
+          "11046388",
+          "HELADOS ARTIKA SELVA E.I.R.L.",
+          "",
+          "TARAPOTO"
+        ]
+      }
+    ]
+  }
+}
