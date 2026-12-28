@@ -8,6 +8,6 @@ COPY public ./public
 RUN chown -R node:node /app /ms-playwright
 USER node
 ENV NODE_ENV=production
-ENV PORT=3000
-EXPOSE 3000
-CMD ["xvfb-run", "-a", "node", "server.js"]
+ENV PORT=10000
+EXPOSE 10000
+CMD ["node", "server.js"]

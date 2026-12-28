@@ -3,6 +3,7 @@ const express=require('express');
 const path=require('node:path');
 const {randomBytes,timingSafeEqual}=require('node:crypto');
 const {chromium}=require('playwright');
+const {spawn}=require('node:child_process');
 const storage=require('./storage');
 const app=express();const PASSWORD=process.env.APP_PASSWORD;
 if(!PASSWORD||PASSWORD.length<12)throw Error('Configura APP_PASSWORD con un mínimo de 12 caracteres.');
@@ -20,17 +21,30 @@ const allowed=page=>{try{return new URL(page.url()).origin===ORIGIN;}catch{retur
 const getName=req=>typeof req.body?.nombre==='string'?req.body.nombre.trim():'';
 const validName=name=>name.length>=3&&name.length<=160&&storage.normalize(name).length>=3;
 function session(req){const s=current;return s&&req.get('X-Session-Id')===s.id?s:null;}
-async function close(s){if(!s)return;clearTimeout(s.timer);if(current===s)current=null;await s.browser?.close().catch(()=>{});}
+function createDisplay(){
+ return new Promise((resolve,reject)=>{
+  const child=spawn('Xvfb',['-displayfd','3','-screen','0',`${VIEW.width}x${VIEW.height}x24`,'-nolisten','tcp','-ac'],{stdio:['ignore','ignore','pipe','pipe']});
+  let stderr='',out='',done=false;
+  child.stderr.on('data',b=>{stderr=(stderr+String(b)).slice(-1000);});
+  const fail=e=>{if(done)return;done=true;clearTimeout(timeout);try{child.kill();}catch{}reject(e);};
+  const timeout=setTimeout(()=>fail(Error('Xvfb no inició a tiempo. '+stderr)),15000);
+  child.once('error',fail);
+  child.once('exit',code=>fail(Error('Xvfb terminó: '+code+' '+stderr)));
+  child.stdio[3].on('data',buffer=>{out+=String(buffer);const m=out.match(/^(\d+)\s*\n/);if(m&&!done){done=true;clearTimeout(timeout);resolve({child,display:':'+m[1]});}});
+ });
+}
+async function stopDisplay(d){if(!d?.child||d.child.exitCode!==null)return;const p=d.child;await new Promise(resolve=>{const timer=setTimeout(resolve,1500);p.once('exit',()=>{clearTimeout(timer);resolve();});try{p.kill('SIGTERM');}catch{clearTimeout(timer);resolve();}});}
+async function close(s){if(!s)return;if(s.closing)return s.closing;clearTimeout(s.timer);s.closing=(async()=>{await s.browser?.close().catch(()=>{});await stopDisplay(s.display);if(current===s)current=null;})();return s.closing;}
 function remember(id,data){completed.set(id,data);const timer=setTimeout(()=>completed.delete(id),120000);timer.unref();}
 app.post('/api/buscar',async(req,res)=>{const nombre=getName(req);if(!validName(nombre))return res.status(400).json({error:'Ingresa al menos 3 caracteres de la razón social.'});try{res.json(await storage.lookup(nombre));}catch(e){res.status(500).json({error:'No se pudo consultar los registros guardados.'});}});
 app.get('/api/config',(req,res)=>res.json({permanente:storage.configured}));
 app.post('/api/consulta/iniciar',async(req,res)=>{
  const nombre=getName(req);if(!validName(nombre))return res.status(400).json({error:'Razón social no válida.'});if(launching||current)return res.status(409).json({error:'Hay otra consulta SUNARP en curso. Espera a que finalice.'});
- launching=true;let browser;
- try{browser=await chromium.launch({headless:false,args:['--disable-dev-shm-usage'],timeout:25000});const page=await browser.newPage({viewport:VIEW,locale:'es-PE'});page.setDefaultTimeout(12000);
+ launching=true;let browser,display;
+ try{display=await createDisplay();browser=await chromium.launch({headless:false,env:{...process.env,DISPLAY:display.display},args:['--disable-dev-shm-usage'],timeout:25000});const page=await browser.newPage({viewport:VIEW,locale:'es-PE'});page.setDefaultTimeout(12000);
  await page.goto(URL_SUNARP,{waitUntil:'domcontentloaded',timeout:25000});if(!allowed(page))throw Error('Destino fuera del portal SUNARP');const input=page.locator('input[type="text"]').first();await input.waitFor({state:'visible',timeout:12000});await input.fill(nombre.toUpperCase());
- const s={id:randomBytes(24).toString('hex'),nombre,browser,page,requested:false,saving:null,lastAction:0,timer:null};current=s;s.timer=setTimeout(()=>close(s),180000);res.json({id:s.id,width:VIEW.width,height:VIEW.height});
- }catch(e){await browser?.close().catch(()=>{});console.error('No se abrió el formulario SUNARP:',String(e.message).split('\n')[0]);res.status(502).json({error:'No fue posible abrir el formulario oficial desde Render. Puede estar bloqueado o superar los recursos del plan gratuito.'});}finally{launching=false;}
+ const s={id:randomBytes(24).toString('hex'),nombre,browser,page,display,requested:false,saving:null,lastAction:0,timer:null};current=s;s.timer=setTimeout(()=>close(s),180000);res.json({id:s.id,width:VIEW.width,height:VIEW.height});
+ }catch(e){await browser?.close().catch(()=>{});await stopDisplay(display);console.error('No se abrió el formulario SUNARP:',String(e.message).split('\n')[0]);res.status(502).json({error:'No fue posible abrir el formulario oficial desde Render. Puede estar bloqueado o superar los recursos del plan gratuito.'});}finally{launching=false;}
 });
 app.get('/api/consulta/vista',async(req,res)=>{const s=session(req);if(!s||!allowed(s.page))return res.sendStatus(410);try{res.type('jpeg').send(await s.page.screenshot({type:'jpeg',quality:72,timeout:8000}));}catch{res.sendStatus(502);}});
 app.post('/api/consulta/click',async(req,res)=>{const s=session(req);if(!s||!allowed(s.page))return res.sendStatus(410);const x=Number(req.body?.x),y=Number(req.body?.y);if(!Number.isFinite(x)||!Number.isFinite(y)||x<0||y<0||x>=VIEW.width||y>=VIEW.height)return res.sendStatus(400);if(Date.now()-s.lastAction<250)return res.sendStatus(429);s.lastAction=Date.now();try{await s.page.mouse.click(x,y);res.json({ok:true});}catch{res.sendStatus(502);}});
@@ -40,4 +54,5 @@ app.get('/api/consulta/estado',async(req,res)=>{const id=req.get('X-Session-Id')
  try{if(s.saving)return res.json({estado:'procesando'});const {rows,noResults}=await readResults(s.page);if(rows.length){s.saving=storage.save(s.nombre,rows);const result=await s.saving;const done={estado:'completo',...result};remember(s.id,done);await close(s);return res.json(done);}if(s.requested&&noResults){const done={estado:'sin_resultados',resultados:[]};remember(s.id,done);await close(s);return res.json(done);}return res.json({estado:'verificacion'});}catch{if(s.saving)return res.json({estado:'procesando'});return res.json({estado:'verificacion'});}});
 app.post('/api/consulta/cerrar',async(req,res)=>{const s=session(req);if(s)await close(s);res.json({ok:true});});
 process.on('SIGTERM',()=>close(current).finally(()=>process.exit(0)));
-app.listen(process.env.PORT||3000,'0.0.0.0',()=>console.log('Buscador listo. D1 configurado: '+storage.configured));
+const PORT=Number(process.env.PORT)||10000;
+app.listen(PORT,'0.0.0.0',()=>console.log(`Buscador listo en puerto ${PORT}. D1 configurado: ${storage.configured}`));
