@@ -41,10 +41,17 @@ app.get('/api/config',(req,res)=>res.json({permanente:storage.configured}));
 app.post('/api/consulta/iniciar',async(req,res)=>{
  const nombre=getName(req);if(!validName(nombre))return res.status(400).json({error:'Razón social no válida.'});if(launching||current)return res.status(409).json({error:'Hay otra consulta SUNARP en curso. Espera a que finalice.'});
  launching=true;let browser,display;
- try{display=await createDisplay();browser=await chromium.launch({headless:false,env:{...process.env,DISPLAY:display.display},args:['--disable-dev-shm-usage'],timeout:25000});const page=await browser.newPage({viewport:VIEW,locale:'es-PE'});page.setDefaultTimeout(12000);
- await page.goto(URL_SUNARP,{waitUntil:'domcontentloaded',timeout:25000});if(!allowed(page))throw Error('Destino fuera del portal SUNARP');const input=page.locator('input[type="text"]').first();await input.waitFor({state:'visible',timeout:12000});await input.fill(nombre.toUpperCase());
+ try{display=await createDisplay();browser=await chromium.launch({headless:false,env:{...process.env,DISPLAY:display.display},args:['--disable-dev-shm-usage'],timeout:25000});const page=await browser.newPage({viewport:VIEW,locale:'es-PE'});page.setDefaultTimeout(35000);
+ console.log('Chromium iniciado; abriendo SUNARP.');
+ page.on('requestfailed',request=>{if(request.isNavigationRequest()&&request.frame()===page.mainFrame())console.log('SUNARP navegación fallida:',request.failure()?.errorText||'sin detalle');});
+ page.on('response',response=>{if(response.request().isNavigationRequest()&&response.request().frame()===page.mainFrame())console.log('SUNARP respuesta HTTP:',response.status());});
+ const response=await page.goto(URL_SUNARP,{waitUntil:'commit',timeout:55000});
+ console.log('SUNARP navegación confirmada; HTTP',response?.status()||'sin respuesta');
+ if(!allowed(page))throw Error('Destino fuera del portal SUNARP');
+ if(response&&response.status()>=400)throw Error('SUNARP devolvió HTTP '+response.status());
+ const input=page.locator('input[type="text"]').first();await input.waitFor({state:'visible',timeout:35000});await input.fill(nombre.toUpperCase());console.log('Formulario oficial visible.');
  const s={id:randomBytes(24).toString('hex'),nombre,browser,page,display,requested:false,saving:null,lastAction:0,timer:null};current=s;s.timer=setTimeout(()=>close(s),180000);res.json({id:s.id,width:VIEW.width,height:VIEW.height});
- }catch(e){await browser?.close().catch(()=>{});await stopDisplay(display);console.error('No se abrió el formulario SUNARP:',String(e.message).split('\n')[0]);res.status(502).json({error:'No fue posible abrir el formulario oficial desde Render. Puede estar bloqueado o superar los recursos del plan gratuito.'});}finally{launching=false;}
+ }catch(e){await browser?.close().catch(()=>{});await stopDisplay(display);console.error('No se abrió el formulario SUNARP:',String(e.message).split('\n')[0]);res.status(502).json({error:'El formulario oficial no llegó a estar disponible. Revisa los logs de Render para ver si hubo un timeout o una respuesta HTTP de SUNARP. No se ha guardado ningún resultado.'});}finally{launching=false;}
 });
 app.get('/api/consulta/vista',async(req,res)=>{const s=session(req);if(!s||!allowed(s.page))return res.sendStatus(410);try{res.type('jpeg').send(await s.page.screenshot({type:'jpeg',quality:72,timeout:8000}));}catch{res.sendStatus(502);}});
 app.post('/api/consulta/click',async(req,res)=>{const s=session(req);if(!s||!allowed(s.page))return res.sendStatus(410);const x=Number(req.body?.x),y=Number(req.body?.y);if(!Number.isFinite(x)||!Number.isFinite(y)||x<0||y<0||x>=VIEW.width||y>=VIEW.height)return res.sendStatus(400);if(Date.now()-s.lastAction<250)return res.sendStatus(429);s.lastAction=Date.now();try{await s.page.mouse.click(x,y);res.json({ok:true});}catch{res.sendStatus(502);}});
